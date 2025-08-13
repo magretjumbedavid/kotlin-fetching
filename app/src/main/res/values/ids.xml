@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="rvNames" type="id">rvNames</item>
+    <item name="layout" type="id">layout</item>
+    <item name="rvPosts" type="id">rvPosts</item>
+    <item name="cvPost" type="id">cvPost</item>
+</resources>
